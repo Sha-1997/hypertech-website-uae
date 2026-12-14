@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     google: "DQVsgH8PqoMDt0giO4HWT4Aya1eo3J364Fr99d7o2Dw",
   },
 
-  
+
   title: "iPhone 17 Pro Offers in UAE | HyperTech",
 
   description:
