@@ -15,6 +15,10 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://hypertech-website-uae.vercel.app"),
 
+  verification: {
+    google: "DQVsgH8PqoMDt0giO4HWT4Aya1eo3J364Fr99d7o2Dw",
+  },
+
   
   title: "iPhone 17 Pro Offers in UAE | HyperTech",
 
